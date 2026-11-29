@@ -1,3 +1,4 @@
+![Uploading Snímek obrazovky 2026-11-29 214338.png…]()
 # My-first-shooter-survival-game
 This is my first survival shooting game, where waves of enemies try to hunt you down, and all you have is your trusty gun.
 So this is my first survival shooter game. The idea of this project is that, i wanted to create a game similliar to COD zombies. Which means you have rounds and more and more enemies spawn while you get better weapons and upgrades. So i made similliar. You have power ups, such as a Reload pickup, which shortens your shooting cooldown and gives you +1 to max ammunition. The same goes for the hearts pickup, but the hearts pickup gives you +1 to max health. Then you have a Shield, which blocks all incoming damage for 5 seconds. And then you have a Speed boost, which increases you movement speed by 70% for 5 seconds. The map was a model from Tiled which i used. 
